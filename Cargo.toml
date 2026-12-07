@@ -1,0 +1,9 @@
+[package]
+name = "armurerie"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Uniquement pour l'affichage, le clavier et la boucle de jeu.
+# Toute la logique du jeu est en Rust "du cours".
+macroquad = "0.4"
